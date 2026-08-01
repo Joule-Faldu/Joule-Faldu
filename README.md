@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Joule 👋
 
-<!--
-**Joule-Faldu/Joule-Faldu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build automation products, secure backend systems, and practical software.
 
-Here are some ideas to get you started:
+## What I'm working on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Building a production-oriented backend for licensing, delivery, and workflow automation
+- Developing reliable APIs with TypeScript, Node.js, PostgreSQL, and Prisma
+- Exploring Python automation, cloud systems, and cybersecurity
+- Improving software through testing, debugging, documentation, and secure design
+
+## Technologies
+
+`Python` `TypeScript` `Node.js` `Express` `PostgreSQL` `Prisma` `Git` `GitHub`
+
+## Current focus
+
+- Backend engineering
+- Automation systems
+- Secure API design
+- Databases and cloud infrastructure
+- Testing and debugging
